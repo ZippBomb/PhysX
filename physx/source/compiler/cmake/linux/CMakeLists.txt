@@ -41,6 +41,7 @@ SET(CLANG_WARNINGS "-ferror-limit=0 -Wall -Wextra -Werror -Weverything\
     -Wno-conversion \
     -Wno-covered-switch-default \
     -Wno-deprecated \
+    -Wno-deprecated-gpu-targets \
     -Wno-documentation-deprecated-sync \
     -Wno-documentation-unknown-command \
     -Wno-exit-time-destructors \
@@ -84,6 +85,7 @@ SET(GCC_WARNINGS "-Wall -Werror \
 	-Wno-array-bounds \
 	-Wno-class-memaccess \
 	-Wno-conversion-null \
+    -Wno-deprecated-gpu-targets \
 	-Wno-format \
 	-Wno-format-overflow \
 	-Wno-invalid-offsetof \
