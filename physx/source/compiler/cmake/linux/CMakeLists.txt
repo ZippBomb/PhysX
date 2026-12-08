@@ -77,6 +77,8 @@ SET(CLANG_WARNINGS "-ferror-limit=0 -Wall -Wextra -Werror -Weverything\
     -Wno-zero-as-null-pointer-constant \
     -Wno-reserved-identifier \
     -Wno-undefined-func-template \
+    -Wno-format-overflow \
+    -Wno-free-nonheap-object \
 ")
 
 SET(GCC_WARNINGS "-Wall -Werror \
@@ -105,6 +107,8 @@ SET(GCC_WARNINGS "-Wall -Werror \
 	-Wno-unused-result \
 	-Wno-unknown-pragmas \
 	-Wno-use-after-free \
+    -Wno-format-overflow \
+    -Wno-free-nonheap-object \
 ")
 
 IF(CMAKE_SYSTEM_PROCESSOR STREQUAL "aarch64")
